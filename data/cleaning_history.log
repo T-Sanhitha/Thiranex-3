@@ -1,0 +1,151 @@
+2026-07-07 21:02:18 - INFO - Initializing Data Cleaning & Reporting Automation Pipeline...
+2026-07-07 21:02:18 - INFO - Raw dataset not found. Generating sample messy dataset...
+2026-07-07 21:02:29 - INFO - Initializing Data Cleaning & Reporting Automation Pipeline...
+2026-07-07 21:02:29 - INFO - Raw dataset not found. Generating sample messy dataset...
+2026-07-07 21:02:29 - INFO - Step 1: Loading raw dataset...
+2026-07-07 21:02:29 - INFO - Attempting to load file: data/raw/customer_data_messy.csv
+2026-07-07 21:02:29 - INFO - Successfully loaded dataset with shape: (500, 14)
+2026-07-07 21:02:29 - INFO - Step 2: Cleaning dataset...
+2026-07-07 21:02:29 - INFO - [ID Duplicate Removal] Removed 21 duplicate rows based on column 'ID'. (21 rows affected)
+2026-07-07 21:02:29 - INFO - [Date Standardization] Standardized date formatting in 'Dt_Customer' using ISO standard. (479 rows affected)
+2026-07-07 21:02:29 - INFO - [Text Standardization] Standardized casing and stripped whitespace in 'Education' column. (314 rows affected)
+2026-07-07 21:02:29 - INFO - [Text Standardization] Standardized casing and stripped whitespace in 'Marital_Status' column. (140 rows affected)
+2026-07-07 21:02:29 - INFO - [Text Standardization] Standardized casing and stripped whitespace in 'Kidhome' column. (106 rows affected)
+2026-07-07 21:02:29 - INFO - [Missing Value Imputation] Imputed 119 missing values in numerical 'Teenhome' with Median (1.0). (119 rows affected)
+2026-07-07 21:02:29 - INFO - [Missing Value Imputation] Imputed 5 missing values in numerical 'MntMeatProducts' with Median (755.0). (5 rows affected)
+2026-07-07 21:02:29 - INFO - [Missing Value Imputation] Imputed 9 missing values in numerical 'Complain' with Median (0.0). (9 rows affected)
+2026-07-07 21:02:29 - INFO - [Missing Value Imputation] Imputed 32 missing values in date/time 'Dt_Customer' using forward/backward fill. (32 rows affected)
+2026-07-07 21:02:29 - INFO - [Missing Value Imputation] Imputed 5 missing values in categorical 'Year_Birth' with Mode ('1975'). (5 rows affected)
+2026-07-07 21:02:29 - INFO - [Missing Value Imputation] Imputed 3 missing values in categorical 'Education' with Mode ('Basic'). (3 rows affected)
+2026-07-07 21:02:29 - INFO - [Missing Value Imputation] Imputed 3 missing values in categorical 'Marital_Status' with Mode ('Married'). (3 rows affected)
+2026-07-07 21:02:29 - INFO - [Missing Value Imputation] Imputed 14 missing values in categorical 'Income' with Mode ('65854.2'). (14 rows affected)
+2026-07-07 21:02:29 - INFO - [Missing Value Imputation] Imputed 54 missing values in categorical 'Kidhome' with Mode ('0'). (54 rows affected)
+2026-07-07 21:02:29 - INFO - [Range Correction] Converted 42 negative values to absolute values in 'Recency'. (42 rows affected)
+2026-07-07 21:02:29 - INFO - [Range Correction] Converted 6 negative values to absolute values in 'MntWines'. (6 rows affected)
+2026-07-07 21:02:41 - INFO - Initializing Data Cleaning & Reporting Automation Pipeline...
+2026-07-07 21:02:41 - INFO - Step 1: Loading raw dataset...
+2026-07-07 21:02:41 - INFO - Attempting to load file: data/raw/customer_data_messy.csv
+2026-07-07 21:02:41 - INFO - Successfully loaded dataset with shape: (500, 14)
+2026-07-07 21:02:41 - INFO - Step 2: Cleaning dataset...
+2026-07-07 21:02:41 - INFO - [ID Duplicate Removal] Removed 21 duplicate rows based on column 'ID'. (21 rows affected)
+2026-07-07 21:02:56 - INFO - Initializing Data Cleaning & Reporting Automation Pipeline...
+2026-07-07 21:02:56 - INFO - Step 1: Loading raw dataset...
+2026-07-07 21:02:56 - INFO - Attempting to load file: data/raw/customer_data_messy.csv
+2026-07-07 21:02:56 - INFO - Successfully loaded dataset with shape: (500, 14)
+2026-07-07 21:02:56 - INFO - Step 2: Cleaning dataset...
+2026-07-07 21:02:56 - INFO - [ID Duplicate Removal] Removed 21 duplicate rows based on column 'ID'. (21 rows affected)
+2026-07-07 21:03:04 - INFO - Initializing Data Cleaning & Reporting Automation Pipeline...
+2026-07-07 21:03:04 - INFO - Step 1: Loading raw dataset...
+2026-07-07 21:03:04 - INFO - Attempting to load file: data/raw/customer_data_messy.csv
+2026-07-07 21:03:04 - INFO - Successfully loaded dataset with shape: (500, 14)
+2026-07-07 21:03:04 - INFO - Step 2: Cleaning dataset...
+2026-07-07 21:03:04 - INFO - [ID Duplicate Removal] Removed 21 duplicate rows based on column 'ID'. (21 rows affected)
+2026-07-07 21:03:04 - INFO - [Numeric Coercion] Coerced 'Year_Birth' to numeric (removed invalid text representations). (479 rows affected)
+2026-07-07 21:03:04 - INFO - [Numeric Coercion] Parsed and cleaned currency/numeric formatting in 'Income'. (479 rows affected)
+2026-07-07 21:03:04 - INFO - [Numeric Coercion] Coerced 'Kidhome' to numeric. (479 rows affected)
+2026-07-07 21:03:04 - INFO - [Date Standardization] Standardized date formatting in 'Dt_Customer' using ISO standard. (479 rows affected)
+2026-07-07 21:03:04 - INFO - [Text Standardization] Standardized casing and stripped whitespace in 'Education' column. (314 rows affected)
+2026-07-07 21:03:04 - INFO - [Text Standardization] Standardized casing and stripped whitespace in 'Marital_Status' column. (140 rows affected)
+2026-07-07 21:03:04 - INFO - [Missing Value Imputation] Imputed 6 missing values in numerical 'Year_Birth' with Median (1975.0). (6 rows affected)
+2026-07-07 21:03:04 - INFO - [Missing Value Imputation] Imputed 14 missing values in numerical 'Income' with Median (55469.0). (14 rows affected)
+2026-07-07 21:03:04 - INFO - [Missing Value Imputation] Imputed 106 missing values in numerical 'Kidhome' with Median (1.0). (106 rows affected)
+2026-07-07 21:03:04 - INFO - [Missing Value Imputation] Imputed 119 missing values in numerical 'Teenhome' with Median (1.0). (119 rows affected)
+2026-07-07 21:03:04 - INFO - [Missing Value Imputation] Imputed 5 missing values in numerical 'MntMeatProducts' with Median (755.0). (5 rows affected)
+2026-07-07 21:03:04 - INFO - [Missing Value Imputation] Imputed 9 missing values in numerical 'Complain' with Median (0.0). (9 rows affected)
+2026-07-07 21:03:04 - INFO - [Missing Value Imputation] Imputed 32 missing values in date/time 'Dt_Customer' using forward/backward fill. (32 rows affected)
+2026-07-07 21:03:04 - INFO - [Missing Value Imputation] Imputed 3 missing values in categorical 'Education' with Mode ('Basic'). (3 rows affected)
+2026-07-07 21:03:04 - INFO - [Missing Value Imputation] Imputed 3 missing values in categorical 'Marital_Status' with Mode ('Married'). (3 rows affected)
+2026-07-07 21:03:04 - INFO - [Range Correction] Converted 1 negative values to absolute values in 'Income'. (1 rows affected)
+2026-07-07 21:03:04 - INFO - [Range Correction] Converted 42 negative values to absolute values in 'Recency'. (42 rows affected)
+2026-07-07 21:03:04 - INFO - [Range Correction] Converted 6 negative values to absolute values in 'MntWines'. (6 rows affected)
+2026-07-07 21:03:04 - INFO - [Range Correction] Replaced 1 invalid/unrealistic birth years with median Year_Birth (1975.0). (1 rows affected)
+2026-07-07 21:03:04 - INFO - [Outlier Capping] Capped 6 outliers in 'Income' to IQR boundaries [16770.73, 92452.92]. (6 rows affected)
+2026-07-07 21:03:04 - INFO - Step 3: Validating dataset...
+2026-07-07 21:03:04 - INFO - Saved data validation report to reports/validation_report.md
+2026-07-07 21:03:04 - INFO - Step 4: Generating Exploratory Data Analysis (EDA) static charts...
+2026-07-07 21:03:06 - ERROR - Error generating income analysis plot: Invalid regular expression: invalid escape sequence: \€
+2026-07-07 21:03:06 - INFO - All static charts generated successfully.
+2026-07-07 21:03:06 - INFO - Step 5: Exporting cleaned files...
+2026-07-07 21:03:06 - INFO - Cleaned dataset exported to CSV: data/cleaned\cleaned_dataset.csv
+2026-07-07 21:03:06 - INFO - Cleaned dataset exported to Excel: data/cleaned\cleaned_dataset.xlsx
+2026-07-07 21:03:07 - INFO - Summary statistics exported to: data/cleaned\summary_statistics.xlsx
+2026-07-07 21:03:07 - INFO - Step 6: Generating automated reports (PDF & Excel)...
+2026-07-07 21:03:07 - INFO - Successfully generated PDF quality report at: reports/pdf/quality_report.pdf
+2026-07-07 21:03:07 - INFO - Successfully generated formatted Excel report at: reports/excel/cleaned_report.xlsx
+2026-07-07 21:03:07 - INFO - Pipeline executed successfully! All output files are available in data/ and reports/ directories.
+2026-07-07 21:03:19 - INFO - Initializing Data Cleaning & Reporting Automation Pipeline...
+2026-07-07 21:03:19 - INFO - Step 1: Loading raw dataset...
+2026-07-07 21:03:19 - INFO - Attempting to load file: data/raw/customer_data_messy.csv
+2026-07-07 21:03:19 - INFO - Successfully loaded dataset with shape: (500, 14)
+2026-07-07 21:03:19 - INFO - Step 2: Cleaning dataset...
+2026-07-07 21:03:19 - INFO - [ID Duplicate Removal] Removed 21 duplicate rows based on column 'ID'. (21 rows affected)
+2026-07-07 21:03:19 - INFO - [Numeric Coercion] Coerced 'Year_Birth' to numeric (removed invalid text representations). (479 rows affected)
+2026-07-07 21:03:19 - INFO - [Numeric Coercion] Parsed and cleaned currency/numeric formatting in 'Income'. (479 rows affected)
+2026-07-07 21:03:19 - INFO - [Numeric Coercion] Coerced 'Kidhome' to numeric. (479 rows affected)
+2026-07-07 21:03:19 - INFO - [Date Standardization] Standardized date formatting in 'Dt_Customer' using ISO standard. (479 rows affected)
+2026-07-07 21:03:19 - INFO - [Text Standardization] Standardized casing and stripped whitespace in 'Education' column. (314 rows affected)
+2026-07-07 21:03:19 - INFO - [Text Standardization] Standardized casing and stripped whitespace in 'Marital_Status' column. (140 rows affected)
+2026-07-07 21:03:19 - INFO - [Missing Value Imputation] Imputed 6 missing values in numerical 'Year_Birth' with Median (1975.0). (6 rows affected)
+2026-07-07 21:03:19 - INFO - [Missing Value Imputation] Imputed 14 missing values in numerical 'Income' with Median (55469.0). (14 rows affected)
+2026-07-07 21:03:19 - INFO - [Missing Value Imputation] Imputed 106 missing values in numerical 'Kidhome' with Median (1.0). (106 rows affected)
+2026-07-07 21:03:19 - INFO - [Missing Value Imputation] Imputed 119 missing values in numerical 'Teenhome' with Median (1.0). (119 rows affected)
+2026-07-07 21:03:19 - INFO - [Missing Value Imputation] Imputed 5 missing values in numerical 'MntMeatProducts' with Median (755.0). (5 rows affected)
+2026-07-07 21:03:19 - INFO - [Missing Value Imputation] Imputed 9 missing values in numerical 'Complain' with Median (0.0). (9 rows affected)
+2026-07-07 21:03:19 - INFO - [Missing Value Imputation] Imputed 32 missing values in date/time 'Dt_Customer' using forward/backward fill. (32 rows affected)
+2026-07-07 21:03:19 - INFO - [Missing Value Imputation] Imputed 3 missing values in categorical 'Education' with Mode ('Basic'). (3 rows affected)
+2026-07-07 21:03:19 - INFO - [Missing Value Imputation] Imputed 3 missing values in categorical 'Marital_Status' with Mode ('Married'). (3 rows affected)
+2026-07-07 21:03:19 - INFO - [Range Correction] Converted 1 negative values to absolute values in 'Income'. (1 rows affected)
+2026-07-07 21:03:19 - INFO - [Range Correction] Converted 42 negative values to absolute values in 'Recency'. (42 rows affected)
+2026-07-07 21:03:19 - INFO - [Range Correction] Converted 6 negative values to absolute values in 'MntWines'. (6 rows affected)
+2026-07-07 21:03:19 - INFO - [Range Correction] Replaced 1 invalid/unrealistic birth years with median Year_Birth (1975.0). (1 rows affected)
+2026-07-07 21:03:19 - INFO - [Outlier Capping] Capped 6 outliers in 'Income' to IQR boundaries [16770.73, 92452.92]. (6 rows affected)
+2026-07-07 21:03:19 - INFO - Step 3: Validating dataset...
+2026-07-07 21:03:19 - INFO - Saved data validation report to reports/validation_report.md
+2026-07-07 21:03:19 - INFO - Step 4: Generating Exploratory Data Analysis (EDA) static charts...
+2026-07-07 21:03:22 - INFO - All static charts generated successfully.
+2026-07-07 21:03:22 - INFO - Step 5: Exporting cleaned files...
+2026-07-07 21:03:22 - INFO - Cleaned dataset exported to CSV: data/cleaned\cleaned_dataset.csv
+2026-07-07 21:03:22 - INFO - Cleaned dataset exported to Excel: data/cleaned\cleaned_dataset.xlsx
+2026-07-07 21:03:22 - INFO - Summary statistics exported to: data/cleaned\summary_statistics.xlsx
+2026-07-07 21:03:22 - INFO - Step 6: Generating automated reports (PDF & Excel)...
+2026-07-07 21:03:22 - INFO - Successfully generated PDF quality report at: reports/pdf/quality_report.pdf
+2026-07-07 21:03:22 - INFO - Successfully generated formatted Excel report at: reports/excel/cleaned_report.xlsx
+2026-07-07 21:03:22 - INFO - Pipeline executed successfully! All output files are available in data/ and reports/ directories.
+2026-07-07 21:10:30 - INFO - Initializing Data Cleaning & Reporting Automation Pipeline...
+2026-07-07 21:10:30 - INFO - Step 1: Loading raw dataset...
+2026-07-07 21:10:30 - INFO - Attempting to load file: data/raw/customer_data_messy.csv
+2026-07-07 21:10:30 - INFO - Successfully loaded dataset with shape: (500, 14)
+2026-07-07 21:10:30 - INFO - Step 2: Cleaning dataset...
+2026-07-07 21:10:30 - INFO - [ID Duplicate Removal] Removed 21 duplicate rows based on column 'ID'. (21 rows affected)
+2026-07-07 21:10:30 - INFO - [Numeric Coercion] Coerced 'Year_Birth' to numeric (removed invalid text representations). (479 rows affected)
+2026-07-07 21:10:30 - INFO - [Numeric Coercion] Parsed and cleaned currency/numeric formatting in 'Income'. (479 rows affected)
+2026-07-07 21:10:30 - INFO - [Numeric Coercion] Coerced 'Kidhome' to numeric. (479 rows affected)
+2026-07-07 21:10:30 - INFO - [Date Standardization] Standardized date formatting in 'Dt_Customer' using ISO standard. (479 rows affected)
+2026-07-07 21:10:30 - INFO - [Text Standardization] Standardized casing and stripped whitespace in 'Education' column. (314 rows affected)
+2026-07-07 21:10:30 - INFO - [Text Standardization] Standardized casing and stripped whitespace in 'Marital_Status' column. (140 rows affected)
+2026-07-07 21:10:30 - INFO - [Missing Value Imputation] Imputed 6 missing values in numerical 'Year_Birth' with Median (1975.0). (6 rows affected)
+2026-07-07 21:10:30 - INFO - [Missing Value Imputation] Imputed 14 missing values in numerical 'Income' with Median (55469.0). (14 rows affected)
+2026-07-07 21:10:30 - INFO - [Missing Value Imputation] Imputed 106 missing values in numerical 'Kidhome' with Median (1.0). (106 rows affected)
+2026-07-07 21:10:30 - INFO - [Missing Value Imputation] Imputed 119 missing values in numerical 'Teenhome' with Median (1.0). (119 rows affected)
+2026-07-07 21:10:30 - INFO - [Missing Value Imputation] Imputed 5 missing values in numerical 'MntMeatProducts' with Median (755.0). (5 rows affected)
+2026-07-07 21:10:30 - INFO - [Missing Value Imputation] Imputed 9 missing values in numerical 'Complain' with Median (0.0). (9 rows affected)
+2026-07-07 21:10:30 - INFO - [Missing Value Imputation] Imputed 32 missing values in date/time 'Dt_Customer' using forward/backward fill. (32 rows affected)
+2026-07-07 21:10:30 - INFO - [Missing Value Imputation] Imputed 3 missing values in categorical 'Education' with Mode ('Basic'). (3 rows affected)
+2026-07-07 21:10:30 - INFO - [Missing Value Imputation] Imputed 3 missing values in categorical 'Marital_Status' with Mode ('Married'). (3 rows affected)
+2026-07-07 21:10:30 - INFO - [Range Correction] Converted 1 negative values to absolute values in 'Income'. (1 rows affected)
+2026-07-07 21:10:30 - INFO - [Range Correction] Converted 42 negative values to absolute values in 'Recency'. (42 rows affected)
+2026-07-07 21:10:30 - INFO - [Range Correction] Converted 6 negative values to absolute values in 'MntWines'. (6 rows affected)
+2026-07-07 21:10:30 - INFO - [Range Correction] Replaced 1 invalid/unrealistic birth years with median Year_Birth (1975.0). (1 rows affected)
+2026-07-07 21:10:30 - INFO - [Outlier Capping] Capped 6 outliers in 'Income' to IQR boundaries [16770.73, 92452.92]. (6 rows affected)
+2026-07-07 21:10:30 - INFO - Step 3: Validating dataset...
+2026-07-07 21:10:30 - INFO - Saved data validation report to reports/validation_report.md
+2026-07-07 21:10:30 - INFO - Step 4: Generating Exploratory Data Analysis (EDA) static charts...
+2026-07-07 21:10:33 - INFO - All static charts generated successfully.
+2026-07-07 21:10:33 - INFO - Step 5: Exporting cleaned files...
+2026-07-07 21:10:33 - INFO - Cleaned dataset exported to CSV: data/cleaned\cleaned_dataset.csv
+2026-07-07 21:10:33 - INFO - Cleaned dataset exported to Excel: data/cleaned\cleaned_dataset.xlsx
+2026-07-07 21:10:33 - INFO - Summary statistics exported to: data/cleaned\summary_statistics.xlsx
+2026-07-07 21:10:33 - INFO - Step 6: Generating automated reports (PDF & Excel)...
+2026-07-07 21:10:33 - INFO - Successfully generated PDF quality report at: reports/pdf/quality_report.pdf
+2026-07-07 21:10:33 - INFO - Successfully generated formatted Excel report at: reports/excel/cleaned_report.xlsx
+2026-07-07 21:10:33 - INFO - Pipeline executed successfully! All output files are available in data/ and reports/ directories.
